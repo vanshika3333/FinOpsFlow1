@@ -1,0 +1,11 @@
+billing_date,provider,service,resource_id,cost,prediction,anomaly_status
+2026-11-01,AWS,EC2,i-001,45.5,-1,Anomaly
+2026-11-01,AWS,S3,bucket-001,12.75,1,Normal
+2026-11-02,AWS,RDS,db-001,32.0,1,Normal
+2026-11-02,AWS,EC2,i-002,28.5,1,Normal
+2026-11-03,AWS,Lambda,func-001,5.25,1,Normal
+2026-11-01,Azure,Virtual Machines,vm-001,40.0,1,Normal
+2026-11-01,Azure,Blob Storage,blob-001,10.5,1,Normal
+2026-11-02,Azure,SQL Database,sql-001,29.0,1,Normal
+2026-11-02,Azure,Functions,func-001,4.75,-1,Anomaly
+2026-11-03,Azure,Virtual Machines,vm-002,25.0,1,Normal

@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_cloud_billing
+    description: "Cleaned cloud billing data"
+
+    columns:
+      - name: billing_date
+        tests:
+          - not_null
+
+      - name: provider
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS', 'Azure']
+
+      - name: service
+        tests:
+          - not_null
+
+      - name: cost
+        tests:
+          - not_null

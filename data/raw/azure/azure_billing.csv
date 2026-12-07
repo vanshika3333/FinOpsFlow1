@@ -1,0 +1,7 @@
+
+billing_date,provider,service,resource_id,region,usage_quantity,usage_unit,cost,currency,environment,team
+2026-11-01,Azure,Virtual Machines,vm-001,centralindia,100,Hours,40.00,USD,production,engineering
+2026-11-01,Azure,Blob Storage,blob-001,centralindia,300,GB,10.50,USD,production,data
+2026-11-02,Azure,SQL Database,sql-001,westindia,24,Hours,29.00,USD,production,engineering
+2026-11-02,Azure,Functions,func-001,westindia,80000,Requests,4.75,USD,development,backend
+2026-11-03,Azure,Virtual Machines,vm-002,centralindia,60,Hours,25.00,USD,development,engineering

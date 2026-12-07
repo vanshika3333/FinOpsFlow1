@@ -1,0 +1,7 @@
+
+billing_date,provider,service,resource_id,region,usage_quantity,usage_unit,cost,currency,environment,team
+2026-11-01,AWS,EC2,i-001,us-east-1,120,Hours,45.50,USD,production,engineering
+2026-11-01,AWS,S3,bucket-001,us-east-1,500,GB,12.75,USD,production,data
+2026-11-02,AWS,RDS,db-001,us-east-1,24,Hours,32.00,USD,production,engineering
+2026-11-02,AWS,EC2,i-002,ap-south-1,80,Hours,28.50,USD,development,engineering
+2026-11-03,AWS,Lambda,func-001,ap-south-1,100000,Requests,5.25,USD,production,backend
